@@ -1,0 +1,51 @@
+{
+  "stats": {
+    "repos": 8,
+    "contributed": 8,
+    "top_langs": "Python, C++",
+    "loc_add": 698171,
+    "loc_del": 1350
+  },
+  "repos": {
+    "KAIF-RIZVI/NARI-PRODUCTION": {
+      "oid": "edd3c3810576ae193fb3916d53d2e43ee21c638c",
+      "add": 538114,
+      "del": 18
+    },
+    "KAIF-RIZVI/DSA": {
+      "oid": "4d857040de7df1b1659361b353b2071b447d9480",
+      "add": 3319,
+      "del": 29
+    },
+    "KAIF-RIZVI/mohd-kaif-portfolio": {
+      "oid": "b4216f14ae9311e55d2f7e03b56e449f79bd7334",
+      "add": 5266,
+      "del": 193
+    },
+    "KAIF-RIZVI/OriginN": {
+      "oid": "5ae3102c16158ff848c9b752ba8503c8bb35fa96",
+      "add": 8461,
+      "del": 395
+    },
+    "KAIF-RIZVI/Simple-OpenGL": {
+      "oid": "33100ef068c052f5bb09de3cafe5ec10bd9d81dc",
+      "add": 0,
+      "del": 0
+    },
+    "KAIF-RIZVI/Email-Outreach-Automation": {
+      "oid": "8d16224b0107c9ce71e5cb847012999de43af9ec",
+      "add": 412,
+      "del": 0
+    },
+    "KAIF-RIZVI/ELARA": {
+      "oid": "2772bb071dc6ea0451bf93236b5747bbc9b20ed4",
+      "add": 141717,
+      "del": 715
+    },
+    "KAIF-RIZVI/MOHD-KAIF": {
+      "oid": "e7895640794184020b243a29566a1d9694ea520d",
+      "add": 882,
+      "del": 0
+    }
+  }
+}
