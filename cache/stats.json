@@ -3,8 +3,8 @@
     "repos": 8,
     "contributed": 8,
     "top_langs": "Python, C++",
-    "loc_add": 698171,
-    "loc_del": 1350
+    "loc_add": 698333,
+    "loc_del": 1518
   },
   "repos": {
     "KAIF-RIZVI/NARI-PRODUCTION": {
@@ -42,10 +42,10 @@
       "add": 141717,
       "del": 715
     },
-    "KAIF-RIZVI/MOHD-KAIF": {
-      "oid": "e7895640794184020b243a29566a1d9694ea520d",
-      "add": 882,
-      "del": 0
+    "KAIF-RIZVI/KAIF-RIZVI": {
+      "oid": "791388a38661dc415a66ba3266d0545654b1e5ac",
+      "add": 1044,
+      "del": 168
     }
   }
 }
