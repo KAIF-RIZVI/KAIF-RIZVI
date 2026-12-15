@@ -35,8 +35,6 @@ FOCUS_INFO = [
 ]
 
 PROFESSIONAL_INFO = [
-    ("Organization", "OriginX Labs"),
-    ("Designation", "Founder & CEO"),
     ("Projects.Featured", "OpenELARA, OriginX Labs"),
     ("Research", "AI/ML & Software Engineering"),
 ]

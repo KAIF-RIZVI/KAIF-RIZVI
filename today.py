@@ -16,7 +16,7 @@ import profile_config as cfg
 
 GRAPHQL_ENDPOINT = "https://api.github.com/graphql"
 CACHE_FILE = Path("cache/stats.json")
-SVG_HEIGHT = 608
+SVG_HEIGHT = 575
 ASCII_X = 24
 ASCII_Y_START = 36
 RIGHT_Y_START = 36
@@ -343,7 +343,7 @@ def render_svg(theme_name: str, ascii_lines: list[str], right_lines: list[list[t
 
     # Fit image.txt verbatim on the left side matching the right-column height
     target_box_w = 450.0
-    target_box_h = 544.0
+    target_box_h = 511.0
     ascii_font_size = min(13.5, target_box_w / (max_cols * 0.602))
     ascii_line_height = min(22.0, target_box_h / num_lines)
     ascii_font_size = max(5.5, min(ascii_font_size, ascii_line_height * 1.12))
